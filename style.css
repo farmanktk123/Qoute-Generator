@@ -1,0 +1,104 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main Container */
+.main-dev {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Quote Card */
+.quote-container {
+    width: 450px;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+.quote-container h3 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* Quote */
+#quotepara {
+    font-size: 22px;
+    color: #444;
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Author Heading */
+.quote-container h4 {
+    font-size: 18px;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+/* Author Name */
+#quoteauthor {
+    font-size: 20px;
+    color: #111;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* Button */
+#GenerateQuote {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4f46e5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover */
+#GenerateQuote:hover {
+    background-color: #372fcf;
+    transform: translateY(-2px);
+}
+
+/* Click Effect */
+#GenerateQuote:active {
+    transform: scale(0.97);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .quote-container {
+        width: 90%;
+        padding: 25px;
+    }
+
+    #quotepara {
+        font-size: 18px;
+    }
+
+    .quote-container h3 {
+        font-size: 24px;
+    }
+}
